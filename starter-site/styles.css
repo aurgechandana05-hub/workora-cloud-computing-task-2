@@ -1,0 +1,58 @@
+/* Neem Tree Library: one small stylesheet that works on phones and computers. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, "Segoe UI", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.55;
+  color: #1d2a26;
+  background: #fbf8f2;
+}
+
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+.top { background: #1f5c4a; color: #fff; }
+.top-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+           padding-top: 12px; padding-bottom: 12px; }
+.brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 700;
+         font-size: 19px; }
+nav a { color: #fff; text-decoration: none; margin-left: 18px; font-weight: 600; }
+nav a:first-child { margin-left: 0; }
+nav a:hover, nav a:focus { text-decoration: underline; }
+
+.hero { background: #e8f1ec; padding: 48px 0 44px; }
+.hero h1 { font-size: 34px; line-height: 1.2; margin: 0 0 12px; max-width: 18em; }
+.hero p { max-width: 36em; margin: 0 0 20px; }
+
+.button { display: inline-block; background: #1f5c4a; color: #fff; padding: 11px 20px; border-radius: 8px;
+          text-decoration: none; font-weight: 700; }
+.button:hover, .button:focus { background: #174536; }
+
+.block { padding-top: 34px; padding-bottom: 6px; }
+h2 { font-size: 25px; margin: 0 0 14px; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.card { background: #fff; border: 1px solid #dfe6e2; border-radius: 12px; padding: 16px 18px; }
+.card h3 { margin: 0 0 6px; font-size: 19px; color: #1f5c4a; }
+.card p { margin: 0; }
+
+.hours { border-collapse: collapse; min-width: 300px; background: #fff; border: 1px solid #dfe6e2; }
+.hours th, .hours td { text-align: left; padding: 9px 14px; border-bottom: 1px solid #dfe6e2; }
+.hours th { font-weight: 600; }
+
+.events { padding-left: 20px; }
+.events li { margin-bottom: 8px; }
+.events strong { display: block; }
+
+a { color: #1f5c4a; }
+
+.foot { margin-top: 40px; background: #1d2a26; color: #e6ece9; font-size: 15px; padding: 14px 0; }
+
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  .hero { padding: 32px 0 30px; }
+  .hero h1 { font-size: 27px; }
+  nav a { margin-left: 12px; }
+  .hours { min-width: 0; width: 100%; }
+}
