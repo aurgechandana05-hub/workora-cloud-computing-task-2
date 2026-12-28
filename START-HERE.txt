@@ -1,0 +1,186 @@
+WORKORA TASK KIT
+Cloud Computing - Task 2 of 7: Host a Static Website in the Cloud
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will publish a small website on a free static host, check that it loads
+over HTTPS and works on a phone, draw how its files reach a visitor, and
+work out what your host would charge at 10,000 visits a month. The kit
+includes a starter website, in case you do not have a page of your own.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-hosting-guide.pdf
+    What you will make, static sites in plain words (host, deploy, DNS, CDN,
+    cache, HTTPS), getting the site ready, choosing a free host, publishing
+    on Cloudflare Pages (with Netlify and Firebase Hosting as other ways),
+    the HTTPS and phone checks, the diagram, the cost at 10,000 visits and
+    common problems.
+- 2-hosting-report-template.docx
+    Your report to fill in: the live link, the HTTPS and phone checks with
+    screenshots, your diagram, the cost note and your sources. Open it in
+    Word or Google Docs.
+- 3-cost-worksheet.xlsx
+    Live formulas: type your page size, requests and deploys to get the data
+    and requests a month, and what four free hosts would do at 10,000 visits
+    and at ten times that. The Free plans sheet lists the allowances with
+    their sources.
+- starter-site/
+    The starter website for a made-up community library: index.html,
+    styles.css, a 404.html page and images/books.svg. Two TODOs in
+    index.html are for you to fill in.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-hosting-guide.pdf, then fill in the two TODOs in
+    starter-site/index.html, or get a small page of your own ready.
+2.  Publish the folder on a free static host such as Cloudflare Pages,
+    Netlify or Firebase Hosting, and note your https address.
+3.  Check HTTPS and the 404 page in the browser, check the site on your
+    phone, and fill in sections 1 to 3 of 2-hosting-report-template.docx.
+4.  Draw how your files reach a visitor: your files, the host, the CDN, DNS
+    and the visitor, with numbered arrows.
+5.  Measure your page in DevTools, fill in 3-cost-worksheet.xlsx and write
+    the cost note, then share the report so that anyone with the link can
+    view it.
+
+WHAT TO HAND IN
+---------------
+- One link: your report as a Google Docs or PDF link (view access), with
+  your live site's https address at the top, the diagram and the cost note.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] The site opens over HTTPS on a computer and on a phone, without sideways
+    scrolling, and a wrong address shows a 404 page.
+[ ] The diagram is your own and shows your files, the host, the CDN, DNS and
+    the visitor in the right order.
+[ ] The cost note uses your own measurements and your host's current free
+    allowance, with a link, and says what 10,000 visits a month would cost.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Cloudflare Docs: Pages direct upload
+    https://developers.cloudflare.com/pages/get-started/direct-upload/
+    Create application, Get started, Drag and drop your files, then Deploy
+    site.
+- Cloudflare Docs: Pages limits
+    https://developers.cloudflare.com/pages/platform/limits/
+    How many files a site may have, and how big each file may be.
+- Cloudflare Pages
+    https://pages.cloudflare.com/
+    The plans: unlimited sites, requests and bandwidth on all of them.
+- Cloudflare Docs: serving Pages
+    https://developers.cloudflare.com/pages/configuration/serving-pages/
+    How Pages finds index.html, and when it shows your 404.html.
+- Netlify Drop
+    https://app.netlify.com/drop
+    Drag a site folder onto this page to publish it.
+- Netlify Docs: create deploys
+    https://docs.netlify.com/deploy/create-deploys/
+    Netlify Drop and the other ways to publish a site.
+- Netlify pricing
+    https://www.netlify.com/pricing/
+    The Free plan and its monthly credits.
+- Netlify Docs: credit-based pricing plans
+    https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/credit-based-pricing-plans/
+    What a deploy, a GB and 10,000 requests cost in credits, and what
+    happens at the limit.
+- Netlify Docs: redirect options
+    https://docs.netlify.com/manage/routing/redirects/redirect-options/
+    Netlify shows your 404.html for addresses that do not exist.
+- Firebase: get started with Firebase Hosting
+    https://firebase.google.com/docs/hosting/quickstart
+    Install the CLI, run firebase init hosting, then firebase deploy.
+- Firebase CLI reference
+    https://firebase.google.com/docs/cli
+    Installing the Firebase CLI with npm, and firebase login.
+- Firebase: Hosting usage, quotas and pricing
+    https://firebase.google.com/docs/hosting/usage-quotas-pricing
+    Storage and data transfer at no cost, and what happens over the limit.
+- Firebase pricing plans
+    https://firebase.google.com/docs/projects/billing/firebase-pricing-plans
+    The no-cost Spark plan and the pay-as-you-go Blaze plan.
+- Firebase pricing
+    https://firebase.google.com/pricing
+    Prices per GB above the no-cost amounts.
+- GitHub Docs: quickstart for GitHub Pages
+    https://docs.github.com/en/pages/quickstart
+    A site from a repository named after your user name.
+- GitHub Docs: GitHub Pages limits
+    https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
+    Site size, the soft bandwidth limit, and what Pages is not meant for.
+- GitHub Docs: creating a custom 404 page for your GitHub Pages site
+    https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-custom-404-page-for-your-github-pages-site
+    A 404.html at the top of the site.
+- MDN: the viewport meta tag
+    https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/viewport
+    Why phones need width=device-width.
+- MDN: what is a URL?
+    https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL
+    The parts of a web address, and absolute and relative links.
+- Python docs: http.server
+    https://docs.python.org/3/library/http.server.html
+    The small test web server, on port 8000 unless you choose another.
+- Google Chrome Help: check if a site's connection is secure
+    https://support.google.com/chrome/answer/95617
+    The security status icon to the left of the address, and what it means.
+- Chrome DevTools: device mode
+    https://developer.chrome.com/docs/devtools/device-mode
+    Toggle device toolbar, the Responsive size and phone sizes.
+- Chrome DevTools: inspect network activity
+    https://developer.chrome.com/docs/devtools/network
+    A first tour of the Network panel.
+- Chrome DevTools: Network features reference
+    https://developer.chrome.com/docs/devtools/network/reference
+    Disable cache, and the request count and transferred size at the bottom
+    of the panel.
+- Cloudflare Learning: what is a CDN?
+    https://www.cloudflare.com/learning/cdn/what-is-a-cdn/
+    How edge servers keep copies of a site close to visitors.
+- Cloudflare Learning: what is DNS?
+    https://www.cloudflare.com/learning/dns/what-is-dns/
+    How a name such as your-site.pages.dev becomes an IP address.
+- Cloudflare Learning: what is HTTPS?
+    https://www.cloudflare.com/learning/ssl/what-is-https/
+    HTTP encrypted with TLS, and why browsers warn about sites without it.
+- draw.io (diagrams.net)
+    https://app.diagrams.net/
+    Free diagram editor in your browser.
+- draw.io docs: create a new diagram
+    https://www.drawio.com/docs/manual/new-diagram/
+    Choosing where to save, and starting from a blank page.
+- draw.io docs: export formats
+    https://www.drawio.com/doc/faq/export-diagram
+    File, Export as, PNG, with the zoom setting for a sharper picture.
+- Google Docs Editors Help: drawings
+    https://support.google.com/docs/answer/179740
+    Insert, Drawing, New inside a Google Doc.
+- Google Docs Editors Help: download a file
+    https://support.google.com/docs/answer/49114
+    File, Download, and the file types, including PDF.
+- Google Drive Help: share files
+    https://support.google.com/drive/answer/2494822
+    General access: Anyone with the link, as a Viewer.
+
+PLEASE NOTE
+-----------
+- Use a free plan. If a host asks for card details, stop and choose another
+  host from the guide.
+- Put nothing private on the site: no phone number, home address or photos
+  of other people. Made-up details, like those in the starter site, are
+  fine.
+- Offers and limits change: read your host's page on the day you write the
+  cost note, and link it.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.

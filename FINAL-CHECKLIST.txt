@@ -1,0 +1,27 @@
+WORKORA CLOUD COMPUTING INTERNSHIP - TASK 2 CHECKLIST
+Student: Aurge Siri Chandana | Date: 28 December 2026
+
+COMPLETED
+[x] Inspected START-HERE.txt, all 7 pages of the hosting guide, report template, workbook, and all starter-site files.
+[x] Preserved the existing website and custom 404 page; no source content edits were necessary.
+[x] Created the Cloudflare Pages project neem-tree-library-aurge-siri and deployed the existing starter-site folder with Wrangler Pages Direct Upload. No Worker was created.
+[x] Live production URL verified: https://neem-tree-library-aurge-siri.pages.dev/
+[x] Homepage HTTPS response: HTTP 200; TLS certificate validation succeeded.
+[x] HTTP URL redirected once to HTTPS; final response HTTP 200.
+[x] /no-such-page returned HTTP 404 with the custom page content.
+[x] Responsive browser checks at 320, 375, 600, 768, and 1280 px; no horizontal overflow.
+[x] Verified and populated cost workbook inputs; recalculated 10,000- and 100,000-visit comparisons.
+[x] Completed the report DOCX and PDF, architecture diagram, and this checklist.
+[x] Captured a genuine 390 x 844 CSS-pixel Chromium responsive-emulation screenshot (not a physical phone).
+
+REQUIRES YOUR MANUAL ACTION
+[ ] Test the live URL on a physical phone and confirm touch interaction/readability.
+[ ] Capture a genuine phone screenshot and browser Site Information/security-panel screenshot; insert both into the report.
+[ ] Open the live site and report in a private/incognito window.
+[ ] Share the final PDF with anyone-with-link view access (for example in Google Drive) and submit that single link.
+
+VERIFIED LIVE WEBSITE URL
+https://neem-tree-library-aurge-siri.pages.dev/
+
+REMAINING SUBMISSION REQUIREMENTS
+Physical-phone test, phone and Site Information screenshots, private-window check, and shared/viewable PDF submission link.
